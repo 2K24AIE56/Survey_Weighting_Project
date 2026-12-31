@@ -1,0 +1,46 @@
+WEIGHT DIAGNOSTICS
+
+Iterations: 3
+Converged: True
+Minimum weight: 3.6673469850891443
+Maximum weight: 136.07140247904346
+Weight ratio: 37.10349825971973
+Design effect: 1.6948744751704732
+Effective sample size: 651.9656860658412
+Total weight: 18640.0
+
+Weight summary
+count    1105.000000
+mean       16.868778
+std        14.068034
+min         3.667347
+25%         9.277675
+50%        13.327770
+75%        20.976530
+max       136.071402
+
+Lowest 10 weights
+resp_id    block gender age_band appliance_band   weight
+ R-0013 Bijakhar   Male    30-44             6+ 3.667347
+ R-0019 Bijakhar   Male    30-44             6+ 3.667347
+ R-0028 Bijakhar   Male    30-44             6+ 3.667347
+ R-0027 Bijakhar   Male    30-44             6+ 3.667347
+ R-0235 Bijakhar   Male    30-44             6+ 3.667347
+ R-0231 Bijakhar   Male    30-44             6+ 3.667347
+ R-0164 Bijakhar   Male    30-44             6+ 3.667347
+ R-0336 Bijakhar   Male    30-44             6+ 3.667347
+ R-0309 Bijakhar   Male    30-44             6+ 3.667347
+ R-0319 Bijakhar   Male    30-44             6+ 3.667347
+
+Highest 10 weights
+resp_id      block gender age_band appliance_band     weight
+ R-0063  Khairwani Female      60+            1-2 136.071402
+ R-0805  Khairwani Female      60+            1-2 136.071402
+ R-0776 Harrabahar Female    45-59            1-2 115.513421
+ R-1045 Harrabahar Female    45-59            1-2 115.513421
+ R-1036  Khairwani Female    45-59            1-2 101.924945
+ R-0509 Harrabahar Female    18-29            1-2  97.981178
+ R-0833 Harrabahar Female    18-29            1-2  97.981178
+ R-0845 Harrabahar Female    18-29            1-2  97.981178
+ R-0722  Tendupani Female      60+            1-2  90.790763
+ R-1135  Khairwani Female    18-29            1-2  86.455116
